@@ -1,0 +1,8 @@
+{
+  "name": "FrameCut Studio",
+  "description": "AI video post-production workstation for automated static and moving watermark removal and long-form viral clip generation with synchronized captions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
